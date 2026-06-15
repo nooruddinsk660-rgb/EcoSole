@@ -1,0 +1,146 @@
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.dashboard__top {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 1.25rem;
+  align-items: stretch;
+}
+
+.dashboard__ring-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.6rem;
+}
+
+.dashboard__ring-note {
+  font-size: 0.85rem;
+  color: var(--charcoal);
+  opacity: 0.7;
+  margin-top: 0.25rem;
+}
+
+.dashboard__compare-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.stat-card {
+  background: #fff;
+  border-radius: var(--radius-md);
+  padding: 1.1rem 1.25rem;
+  border: 1px solid var(--mist);
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.stat-card:hover {
+  box-shadow: 0 8px 20px rgba(15, 61, 46, 0.08);
+  transform: translateY(-1px);
+}
+
+.stat-card--row {
+  flex: 1;
+  justify-content: center;
+}
+
+.stat-card__row-main {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.stat-card__label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--sage);
+}
+
+.stat-card__value {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--forest);
+  line-height: 1.1;
+}
+
+.stat-card__value--sm {
+  font-size: 1.5rem;
+}
+
+.stat-card__value small {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--sage);
+}
+
+.stat-card__sub {
+  font-size: 0.82rem;
+  color: var(--charcoal);
+  opacity: 0.7;
+}
+
+.stat-card__diff {
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.stat-card__diff.is-good {
+  color: var(--sage);
+}
+
+.stat-card__diff.is-bad {
+  color: var(--coral);
+}
+
+.dashboard__charts {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 1.25rem;
+}
+
+.card {
+  background: #fff;
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  border: 1px solid var(--mist);
+  transition: box-shadow 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: 0 10px 24px rgba(15, 61, 46, 0.06);
+}
+
+.card__title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.dashboard__empty {
+  font-size: 0.9rem;
+  color: var(--charcoal);
+  opacity: 0.6;
+  padding: 2.5rem 0;
+  text-align: center;
+}
+
+@media (max-width: 980px) {
+  .dashboard__top {
+    grid-template-columns: 1fr;
+  }
+  .dashboard__charts {
+    grid-template-columns: 1fr;
+  }
+}
